@@ -9,12 +9,13 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestParam;
 
 import com.example.customers.entities.Customer;
+import com.example.customers.services.CustomerService;
 
-// esta clase contiene la lógica de negocio
+//Esta clase contiene la lógica de negocio
 @Service
 public class CustomerController {
     @Autowired
-    private CustomerController service;
+    private CustomerService service;
 
     public Customer getCustomer(@PathVariable Integer id) {
         return service.getCustomer(id);
